@@ -4,6 +4,8 @@ Projet personnel de démonstration en géomatique : conception et administration
 
 **[Consulter le démonstrateur](https://yicxing98.github.io/agriculture-savoie/)**
 
+**[Consulter le dossier technique SQL](sql/README_SQL.md)** — export réel du schéma PostgreSQL, contrôles qualité, normalisation, analyse spatiale, métadonnées, audit des droits et archivage. Les scripts reconstitués sont identifiés comme tels. [Voir les fichiers SQL](sql/).
+
 ## Données et méthode
 
 Les statistiques couvrent 273 communes de Savoie, à partir du RPG 2025 (IGN / ASP) et d'ADMIN EXPRESS COG CARTO PE 2026 (IGN). Intersection spatiale et calcul des surfaces dans le système Lambert-93. Le nombre de parcelles est un comptage par commune, non dédoublonné à l'échelle départementale.
